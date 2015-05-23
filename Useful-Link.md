@@ -5,7 +5,7 @@
 [Serving Authenticated Static Files with Django](http://zacharyvoase.com/2009/09/08/sendfile/)
 
 ## authentication && authorisation
-[Token-based Authentication with JSON Web Token](https://stormpath.com/blog/token-auth-spa/)
+[Token-based Authentication with JSON Web Token](https://stormpath.com/blog/token-auth-spa/)   
 [OpenID & OAuth](http://cakebaker.42dh.com/2008/04/01/openid-versus-oauth-from-the-users-perspective/)
 
 ## grid layout
