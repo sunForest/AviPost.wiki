@@ -16,12 +16,13 @@
 [A cucumber-like testing tool](http://calaba.sh/)
 
 ## UI
-[Web components(the next standard?)](http://webcomponents.org/)  
+[Web components (the next standard?)](http://webcomponents.org/)  
 [Polymer](https://www.polymer-project.org/1.0/)  
+[document-register-element (a simple polyfill for custom element)](https://github.com/WebReflection/document-register-element#document-register-element)  
 [React](https://github.com/facebook/react)  
-[React(and js) for mobile](https://github.com/facebook/react-native)  
+[React (and js) for mobile](https://github.com/facebook/react-native)  
 [Discussion on React](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
-[Riot(lightweight React alternative)](https://github.com/muut/riotjs)  
+[Riot (lightweight React alternative)](https://github.com/muut/riotjs)  
 
 # Getting Insights
 
