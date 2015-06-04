@@ -20,6 +20,7 @@
 [React](https://github.com/facebook/react)  
 [React(and js) for mobile](https://github.com/facebook/react-native)  
 [Discussion on React](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
+[Riot(lightweight React alternative)](https://github.com/muut/riotjs)  
 
 # Getting Insights
 
