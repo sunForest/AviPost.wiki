@@ -15,9 +15,15 @@
 ## mobile apps
 [A cucumber-like testing tool](http://calaba.sh/)
 
+## UI
+[polymer(the next standard?)](https://www.polymer-project.org/1.0/)
+[react](https://github.com/facebook/react)
+[react(and js) for mobile](https://github.com/facebook/react-native)
 
 # Getting Insights
 
 ## restful service design
 
 [Representational State Transfer (REST)](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) by Roy Fielding
+
+## Separation of Concern in Web app?
