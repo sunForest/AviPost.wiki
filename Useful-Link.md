@@ -38,7 +38,7 @@
 
 ## separation of concerns (in web app)?
 [JSX Looks Like An Abomination - But it’s Good for You](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
-(Is Separating HTML and JavaScript Harmful?)[http://www.bitnative.com/2015/03/18/is-separating-html-and-javascript-harmful/]
+[Is Separating HTML and JavaScript Harmful?](http://www.bitnative.com/2015/03/18/is-separating-html-and-javascript-harmful/)
 
 ## functional reactive programming (FRP)
 
