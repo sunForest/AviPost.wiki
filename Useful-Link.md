@@ -15,14 +15,20 @@
 ## mobile apps
 [A cucumber-like testing tool](http://calaba.sh/)
 
-## UI
+## ui
 [Web components (the next standard?)](http://webcomponents.org/)  
 [Polymer](https://www.polymer-project.org/1.0/)  
 [document-register-element (a simple polyfill for custom element)](https://github.com/WebReflection/document-register-element#document-register-element)  
 [React](https://github.com/facebook/react)  
 [React (and js) for mobile](https://github.com/facebook/react-native)  
 [Discussion on React](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
+[React.js and why it's awesome](http://www.slideshare.net/AndrewHull/react-js-and-why-its-awesome)  
 [Riot (lightweight React alternative)](https://github.com/muut/riotjs)  
+
+## frp libraries
+[flyd](https://github.com/paldepind/flyd)  
+[RxJS](https://github.com/Reactive-Extensions/RxJS)  
+[bacon](https://github.com/baconjs/bacon.js/)  
 
 # Getting Insights
 
@@ -30,4 +36,10 @@
 
 [Representational State Transfer (REST)](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) by Roy Fielding
 
-## Separation of Concern in Web app?
+## separation of concerns (in web app)?
+[JSX Looks Like An Abomination - But it’s Good for You](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
+(Is Separating HTML and JavaScript Harmful?)[http://www.bitnative.com/2015/03/18/is-separating-html-and-javascript-harmful/]
+
+## functional reactive programming (FRP)
+
+[The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)  
