@@ -30,6 +30,9 @@
 [RxJS](https://github.com/Reactive-Extensions/RxJS)  
 [bacon](https://github.com/baconjs/bacon.js/)  
 
+## js style guide
+[airbnb](https://github.com/airbnb/javascript)
+
 # Getting Insights
 
 ## restful service design
