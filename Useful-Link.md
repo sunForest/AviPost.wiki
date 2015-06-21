@@ -39,6 +39,8 @@
 
 [Representational State Transfer (REST)](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) by Roy Fielding
 
+[Rechardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html) by Martin Fowler
+
 ## separation of concerns (in web app)?
 [JSX Looks Like An Abomination - But it’s Good for You](https://medium.com/javascript-scene/jsx-looks-like-an-abomination-1c1ec351a918)  
 [Is Separating HTML and JavaScript Harmful?](http://www.bitnative.com/2015/03/18/is-separating-html-and-javascript-harmful/)
