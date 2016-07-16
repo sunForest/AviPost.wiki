@@ -8,8 +8,8 @@
 [Token-based Authentication with JSON Web Token](https://stormpath.com/blog/token-auth-spa/)   
 [OpenID & OAuth](http://cakebaker.42dh.com/2008/04/01/openid-versus-oauth-from-the-users-perspective/)  
 [REST + Social Auth](http://httplambda.com/a-rest-api-with-django-and-oauthw-authentication/?utm_source=Django+Round-up&utm_campaign=a260665e9b-Django_Round_Up_32&utm_medium=email&utm_term=0_2d6dd01daf-a260665e9b-331655361)   
-[oAuth2 + Django](https://www.youtube.com/watch?v=nKmvRQVvNdI)
-[access token on mobile 1](https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security)
+[oAuth2 + Django](https://www.youtube.com/watch?v=nKmvRQVvNdI)  
+[access token on mobile 1](https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security)  
 [access token on mobile 2](https://stormpath.com/blog/manage-authentication-lifecycle-mobile)
 
 ## grid layout
